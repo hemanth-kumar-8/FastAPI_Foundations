@@ -47,6 +47,6 @@ class Book(BaseModel):
     published_year:str
     
 @app.post('/books')
-def create_book(book:Book):
-    books.append(book)
-    return book
+def create_book(bookss:Book):
+    books.append(bookss)
+    return bookss
